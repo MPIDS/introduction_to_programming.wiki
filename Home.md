@@ -1,3 +1,11 @@
+## Course content
+
+1. Basic programming concepts in python: variables, data containers, loops, functions, ...
+
+2. Scientific programming with python: numpy, matplotlib, scipy...
+
+3. Extra topics: pandas, image processing
+
 ## Ideas and things to keep in mind
 
 ### Feedback from previous ENI courses
@@ -11,7 +19,7 @@
 ## Proposals
 
 * peer working, changing every lecture (1)
-* learning through example (swc) (1, 2, 3, 4)
+* learning through example ([swcarpentry](http://swcarpentry.github.io/python-novice-inflammation/)) (1, 2, 3, 4)
 	* An introduction to Python for non-programmers using inflammation data.
 * module 'turtle' for easy try and error experience
 * showing some nice neuroscience applications in the beginning of the course (maybe some image processing of EM data or spike detection) (4)
