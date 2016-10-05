@@ -9,9 +9,11 @@ Now, check if ipython notebook works by typing:
 ipython3 notebook
 If it does, open a new notebook and type
 
-`import numpy`
-`import scipy`
-`import matplotlib.pylab`
+```
+import numpy
+import scipy
+import matplotlib.pylab
+```
 
 Press shift+enter and see what happens. If nothing happens and no error appears, everything is fine.
 If the installation failed, if you don't have root privilege or if you prefer a local user installation, you can also try to install Anaconda as described below for Mac and Windows.
