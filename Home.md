@@ -10,11 +10,11 @@
 
 ### Feedback from previous ENI courses
 
-* too fast
-* more examples on programming logic, algorithmic thinking: loops (for, while), functions, strings
-* plot/organise real recording data, especially since we had many patch-clamp lectures up to that point
-* less math and more biology in the exercise
-* divide class in beginners and advanced
+1. too fast
+1. more examples on programming logic, algorithmic thinking: loops (for, while), functions, strings
+1. plot/organise real recording data, especially since we had many patch-clamp lectures up to that point
+1. less math and more biology in the exercise
+1. divide class in beginners and advanced
 
 ## Proposals
 
