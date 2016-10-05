@@ -4,7 +4,7 @@ During the course, we will use python 3.x and the packages numpy, scipy, matplot
 Linux
 ------
 
-Use your favourite pachage manager to install: python3, python3-numpy, python3-scipy, python3-matplotlib, python3-seaborn, ipython3, ipython3-notebook
+Use your favourite package manager to install: python3, python3-numpy, python3-scipy, python3-matplotlib, python3-seaborn, ipython3, ipython3-notebook
 Now, check if ipython notebook works by typing:
 ipython3 notebook
 If it does, open a new notebook and type
