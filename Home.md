@@ -1,6 +1,6 @@
 ## Ideas and things to keep in mind
 
-### Feedback
+### Feedback from previous ENI courses
 
 * too fast
 * more examples on programming logic, algorithmic thinking: loops (for, while), functions, strings
