@@ -31,9 +31,8 @@ Anaconda also includes a graphical Launcher application that enables you to star
 IPython QTConsole, and Spyder with a single click. 
 On Mac, double click Launcher.app in your ~/anaconda directory. 
 On Windows, you’ll find Launcher in your Start Menu.
-
-```
 Start the IPython Notebook and type:
+```
 import numpy
 import scipy
 import matplotlib.pylab
